@@ -7,6 +7,7 @@
 [more-so](https://github.com/more-so)- am i
 [Alok](https://github.com/alokj8585-eng)- hi I am Alok from zenith.
 -RV ABHINAV- HELLOO!
+-[Adinath kawale](https://github.com/adinathkawale03-star)- first contribution
 - [Lahari Parvatapu](https://github.com/Lahari-954)
 #op-bolthe-gmkr
 - [Chang Oh](https://github.com/chang4oh) - Hello, getting my open-source PR
